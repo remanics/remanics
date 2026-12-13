@@ -19,8 +19,9 @@
 | 분류 | 사용 기술 |
 | :--- | :--- |
 | **Main** | `TypeScript` `React` `Next.js` |
-| **Experience** | `Node.js` `MySQL` `Docker` |
-| **Tools** | `Git` `GitHub Actions` `Figma` |
+| **Experience** | `Node.js` `MySQL` |
+| **Tools** | `Git` `GitHub Actions` |
+| **certificate** | `ADsP` `SQLD` |
 
 ### 📊 GitHub Stats
 [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=remanics&show_icons=true&theme=radical)]
