@@ -16,5 +16,14 @@
 | **Tools** | `Git` `GitHub Actions` |
 | **certificate** | `ADsP` `SQLD` |
 
+### 🚀 Featured Projects
+
+| 프로젝트 | 핵심 역할 및 성과 | 기술 스택 |
+| :--- | :--- | :--- |
+| **프로젝트 B** | 실시간 채팅 기능 설계 및 CI/CD 파이프라인 구축 | `Python` `Websocket` `MySQL` |
+
+### 📫 Contact
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:foseja1114@gmail.com)
+
 ### 📊 GitHub Stats
 <!-- [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=remanics&show_icons=true&theme=radical)] >
