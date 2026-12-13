@@ -1,3 +1,9 @@
+## 👋 안녕하세요, 개발자 remma입니다.
+- [서비스가 잘 구동할 수 있도록 DB를 설계하고 구축하는 개발자]
+- UMC 프로젝트에 집중
+
+---
+
 ### 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
