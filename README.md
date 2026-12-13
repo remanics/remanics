@@ -24,4 +24,4 @@
 | **certificate** | `ADsP` `SQLD` |
 
 ### 📊 GitHub Stats
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=remanics&show_icons=true&theme=radical)]
+<!-- [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=remanics&show_icons=true&theme=radical)] >
